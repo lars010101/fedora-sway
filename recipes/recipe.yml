@@ -33,19 +33,18 @@ modules:
         destination: /etc/
 
   - type: default-flatpaks@v1
-    configurations:
-      - notify: true
-        system: 
-          install:
-            - com.bitwarden.desktop
-            - com.brave.Browser
-            - io.mpv.Mpv
-            - md.obsidian.Obsidian                  # Wiki .md files
-            - org.gnumeric.Gnumeric                 # Spreadsheets
-          remove:
-            - com.transmissionbt.Transmission
-            - org.libreoffice.LibreOffice
-            - org.videolan.VLC
+    notify: true
+    system: 
+      install:
+        - com.bitwarden.desktop
+        - com.brave.Browser
+        - io.mpv.Mpv
+        - md.obsidian.Obsidian                  # Wiki .md files
+        - org.gnumeric.Gnumeric                 # Spreadsheets
+      remove:
+        - com.transmissionbt.Transmission
+        - org.libreoffice.LibreOffice
+        - org.videolan.VLC
 
   - type: script
     scripts:
